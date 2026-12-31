@@ -93,7 +93,7 @@ timeline
 
 ## Projects
 
-### 📡 Intelligent Food Thawing Device — RF Power Amplification
+### 📡 [Intelligent Food Thawing Device — RF Power Amplification](https://github.com/Gordonlyn/rf-thawing-system)
 *Independent project · Feb 2023 – Dec 2024*
 
 A prototype integrating a 40.68 MHz RF power amplification system, real-time temperature/humidity sensing, adaptive power control and app-based remote scheduling — benchmarked against conventional thawing for speed and uniformity.
@@ -105,10 +105,20 @@ A prototype integrating a 40.68 MHz RF power amplification system, real-time tem
 
 A training prototype that simulates how a small change in launch angle or speed would move a shot's landing point. I proposed the idea and MVP scope, and built the [racket impact map](https://github.com/Gordonlyn/rehit/blob/main/docs/research/racket-impact.md) demo.
 
-### 📊 [GPT Trader](https://github.com/Gordonlyn/LGYNN)
+### 📊 [GPT Trader](https://github.com/Gordonlyn/gpt-trader)
 *Python · yfinance · OpenAI API*
 
 A terminal trading game that replays real AAPL prices day by day. You buy, sell or hold with a simulated portfolio, and GPT offers a suggestion each day.
+
+### 📱 [RedWall](https://github.com/Gordonlyn/redwall)
+*React Native · Expo · TypeScript*
+
+A mobile app for focus time, daily spending and tasks, with a weather and daylight view. Data stays on the device.
+
+### 🐍 [Python Projects](https://github.com/Gordonlyn/python-projects)
+*Python*
+
+Small hand-written programs: a custom arithmetic exam, a projectile simulation and a maze-solving robot.
 
 ---
 
