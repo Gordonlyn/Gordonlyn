@@ -22,16 +22,21 @@
 
 I'm a double-degree student in **Physics** and **Information Systems & Analytics** at the University of Hong Kong, with summer coursework at **Stanford** in computer science and technology entrepreneurship.
 
-My work sits between **hardware, code and business**: I've written STM32 firmware for a robotics team, built an RF power-amplification prototype, and now run financial planning for an early-stage AI-for-quant startup.
+My work sits between **hardware, code and business**: I've written STM32 firmware for a robotics team, ran experiments on an RF food-thawing prototype, and now run financial planning for an early-stage AI-for-quant startup.
 
 ---
 
 ## Featured Projects
 
-### 📡 [Intelligent Food Thawing Device — RF Power Amplification](https://github.com/Gordonlyn/rf-thawing-system)
-*Independent project · Feb 2023 – Dec 2024*
+### 🍱 [Gateway to Tomorrow](https://github.com/Gordonlyn/gateway-to-tomorrow)
+*Business case competition 2026 · Top 5, Café de Coral Track*
 
-A prototype integrating a 40.68 MHz RF power amplification system, real-time temperature/humidity sensing, adaptive power control and a phone app design mockup for remote scheduling, benchmarked against conventional thawing for speed and uniformity.
+An interactive pitch that syncs judges' phones with a 64-slide presentation: simulated ordering, meal customization and goal-based nutrition matching. I built the app solo with Claude Code and Codex, alongside the team's business analysis.
+
+### 📡 [Intelligent Food Thawing Device — RF Power Amplification](https://github.com/Gordonlyn/rf-thawing-system)
+*Student research project · Feb 2023 – Dec 2024*
+
+I conceived the system and designed, ran and analysed experiments comparing 40.68 MHz RF thawing with water bath and microwave thawing for speed and uniformity. The prototype uses off-the-shelf RF hardware, and the phone app is a design mockup.
 
 🏆 Second Prize, 2024 "Future Cup" Shanghai S&T Innovation Competition · Third Prize, 39th Shanghai Youth S&T Innovation Competition
 
