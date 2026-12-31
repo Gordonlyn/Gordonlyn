@@ -103,7 +103,7 @@ A prototype integrating a 40.68 MHz RF power amplification system, real-time tem
 ### 🎾 [ReHit](https://github.com/Gordonlyn/rehit)
 *Team project · Hackbridge × neXus 2027 · World models for tennis*
 
-A training prototype that simulates how a small change in launch angle or speed would move a shot's landing point. I proposed the idea and MVP scope, and built the [racket impact map](https://github.com/Gordonlyn/rehit/tree/feature/racket-impact-map) demo.
+A training prototype that simulates how a small change in launch angle or speed would move a shot's landing point. I proposed the idea and MVP scope, and built the [racket impact map](https://github.com/Gordonlyn/rehit/blob/main/docs/research/racket-impact.md) demo.
 
 ### 📊 [GPT Trader](https://github.com/Gordonlyn/LGYNN)
 *Python · yfinance · OpenAI API*
