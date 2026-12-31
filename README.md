@@ -26,77 +26,12 @@ My work sits between **hardware, code and business**: I've written STM32 firmwar
 
 ---
 
-## How I Got Here
-
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, Helvetica, Arial','fontSize':'14px','cScale0':'#1f6feb','cScale1':'#1f6feb','cScale2':'#1f6feb','cScale3':'#1f6feb','cScale4':'#1f6feb','cScaleLabel0':'#ffffff','cScaleLabel1':'#ffffff','cScaleLabel2':'#ffffff','cScaleLabel3':'#ffffff','cScaleLabel4':'#ffffff'}}}%%
-timeline
-    2022 : Fudan · Philosophy
-    2023-24 : RF Thawing Device : Shanghai S&T Prizes
-    2025 : HKU Physics + IS&A : RoboMaster Firmware
-    2026 : UBCC President : GAIP · 3rd Place : Web3 Ideathon Finalist
-    Summer 2026 : Stanford IHP : CFO · Alpha Flow
-```
-
----
-
-## Focus Areas
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <b>⚙️ Embedded Systems</b><br/>
-      <sub>STM32 · FreeRTOS · CAN / USART<br/>Cascaded PID control</sub>
-    </td>
-    <td align="center" width="33%">
-      <b>📡 Hardware Prototyping</b><br/>
-      <sub>40.68 MHz RF amplification<br/>Sensing · adaptive power control</sub>
-    </td>
-    <td align="center" width="33%">
-      <b>📈 Startup Finance</b><br/>
-      <sub>Financial planning · cost modelling<br/>AI-driven quant infrastructure</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <b>🧭 Consulting</b><br/>
-      <sub>Market & competitive research<br/>Digital transformation</sub>
-    </td>
-    <td align="center">
-      <b>🛡️ Insurance Innovation</b><br/>
-      <sub>Actuarial pricing models<br/>Auto-payout mechanism design</sub>
-    </td>
-    <td align="center">
-      <b>🐍 Data & Analytics</b><br/>
-      <sub>Python · MATLAB<br/>Advanced Excel modelling</sub>
-    </td>
-  </tr>
-</table>
-
----
-
-## Experience
-
-**Chief Financial Officer — Alpha Flow** &nbsp;·&nbsp; *Stanford, CA · Jul 2026 – Present*
-- Lead financial planning for an early-stage startup building world-model training infrastructure for AI-driven quantitative trading.
-- Priced the tech stack module by module (solver, operator algebra, controller, visualization) to find where development spend actually goes.
-
-**President — University Business Consulting Club, HKU** &nbsp;·&nbsp; *Hong Kong · Apr 2026 – Present*
-- Designed a Notion-based knowledge management system, cutting admin turnaround by ~30%.
-- Co-hosted networking events with the HKU Investment Banking Club for 300+ students; ran a 5-day orientation camp for 140+ participants.
-
-**Embedded Software Engineer — HKU RoboMaster Team** &nbsp;·&nbsp; *Hong Kong · Oct 2025 – May 2026*
-- C/C++ firmware on STM32 for the robotic dart-launcher subsystem (FreeRTOS, CAN, USART).
-- Tuned cascaded position-velocity PID loops for DJI motors; owned the subsystem from architecture to on-field debugging.
-
----
-
-## Projects
+## Featured Projects
 
 ### 📡 [Intelligent Food Thawing Device — RF Power Amplification](https://github.com/Gordonlyn/rf-thawing-system)
 *Independent project · Feb 2023 – Dec 2024*
 
-A prototype integrating a 40.68 MHz RF power amplification system, real-time temperature/humidity sensing, adaptive power control and app-based remote scheduling — benchmarked against conventional thawing for speed and uniformity.
+A prototype integrating a 40.68 MHz RF power amplification system, real-time temperature/humidity sensing, adaptive power control and a phone app design mockup for remote scheduling, benchmarked against conventional thawing for speed and uniformity.
 
 🏆 Second Prize, 2024 "Future Cup" Shanghai S&T Innovation Competition · Third Prize, 39th Shanghai Youth S&T Innovation Competition
 
@@ -122,17 +57,6 @@ Small hand-written programs: a custom arithmetic exam, a projectile simulation a
 
 ---
 
-## Honors & Case Competitions
-
-| | |
-|---|---|
-| 🥉 **3rd Place** — GAIP Insurance Innovation Competition 2026 (HK Final) | Built the actuarial pricing model and app prototype for an eVTOL air-rescue insurance product |
-| 🏅 **Finalist & Honorable Mention** — Hong Kong Web3 Ideathon 2026 | Led the post-fraud recovery pipeline: insurance pool + auto-payout mechanism |
-| 🎯 **Competitor** — 2026 Bain Cup · HSBC asset-allocation case competition | |
-| 🎓 **HKU Global Short-term Programme** financial assistance (HKD 14,000) | Stanford IHP, Summer 2026 |
-
----
-
 ## Tech Stack
 
 <p>
@@ -148,6 +72,47 @@ Small hand-written programs: a custom arithmetic exam, a projectile simulation a
 
 **Languages:** Mandarin (native) · English (full professional) · Cantonese (conversational)
 **Also:** HKU Mandarin Debate Team — Shanghai Cup, Yunyou Debate Competition
+
+---
+
+## Work & Startup Experience
+
+**Chief Financial Officer — Alpha Flow** &nbsp;·&nbsp; *Stanford, CA · Jul 2026 – Present*
+- Lead financial planning for an early-stage startup building world-model training infrastructure for AI-driven quantitative trading.
+- Priced the tech stack module by module (solver, operator algebra, controller, visualization) to find where development spend actually goes.
+
+**President — University Business Consulting Club, HKU** &nbsp;·&nbsp; *Hong Kong · Apr 2026 – Present*
+- Designed a Notion-based knowledge management system, cutting admin turnaround by ~30%.
+- Co-hosted networking events with the HKU Investment Banking Club for 300+ students; ran a 5-day orientation camp for 140+ participants.
+
+**Embedded Software Engineer — HKU RoboMaster Team** &nbsp;·&nbsp; *Hong Kong · Oct 2025 – May 2026*
+- C/C++ firmware on STM32 for the robotic dart-launcher subsystem (FreeRTOS, CAN, USART).
+- Tuned cascaded position-velocity PID loops for DJI motors; owned the subsystem from architecture to on-field debugging.
+
+---
+
+## Honors & Case Competitions
+
+| | |
+|---|---|
+| 🥉 **3rd Place** — GAIP Insurance Innovation Competition 2026 (HK Final) | Built the actuarial pricing model and app prototype for an eVTOL air-rescue insurance product |
+| 🏅 **Finalist & Honorable Mention** — Hong Kong Web3 Ideathon 2026 | Led the post-fraud recovery pipeline: insurance pool + auto-payout mechanism |
+| 🎯 **Competitor** — 2026 Bain Cup · HSBC asset-allocation case competition | |
+| 🎓 **HKU Global Short-term Programme** financial assistance (HKD 14,000) | Stanford IHP, Summer 2026 |
+
+---
+
+## How I Got Here
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, Helvetica, Arial','fontSize':'14px','cScale0':'#1f6feb','cScale1':'#1f6feb','cScale2':'#1f6feb','cScale3':'#1f6feb','cScale4':'#1f6feb','cScaleLabel0':'#ffffff','cScaleLabel1':'#ffffff','cScaleLabel2':'#ffffff','cScaleLabel3':'#ffffff','cScaleLabel4':'#ffffff'}}}%%
+timeline
+    2022 : Fudan · Philosophy
+    2023-24 : RF Thawing Device : Shanghai S&T Prizes
+    2025 : HKU Physics + IS&A : RoboMaster Firmware
+    2026 : UBCC President : GAIP · 3rd Place : Web3 Ideathon Finalist
+    Summer 2026 : Stanford IHP : CFO · Alpha Flow
+```
 
 ---
 
