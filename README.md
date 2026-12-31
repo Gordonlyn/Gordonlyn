@@ -20,7 +20,7 @@
 
 > *I like carrying one idea all the way: from first principles, to a working prototype, to a number on a spreadsheet.*
 
-I'm a double-degree student in **Physics** and **Information Systems & Analytics** at the University of Hong Kong, with summer coursework at **Stanford** in computer science and technology entrepreneurship.
+I'm a double-major student in **Physics** and **Information Systems & Analytics** at the University of Hong Kong, with summer coursework at **Stanford** in computer science and technology entrepreneurship.
 
 My work sits between **hardware, code and business**: I've written STM32 firmware for a robotics team, run experiments on an RF food-thawing prototype, and now run financial planning for an early-stage AI-for-quant startup.
 
