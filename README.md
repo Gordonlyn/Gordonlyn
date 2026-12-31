@@ -29,7 +29,7 @@ My work sits between **hardware, code and business**: I've written STM32 firmwar
 ## Featured Projects
 
 ### 🍱 [Gateway to Tomorrow](https://github.com/Gordonlyn/gateway-to-tomorrow)
-*Business case competition 2026 · Top 5, Café de Coral Track*
+*Business case competition 2026 · 1st Place, Café de Coral Track*
 
 An interactive pitch that syncs judges' phones with a 64-slide presentation: simulated ordering, meal customization and goal-based nutrition matching. I built the app solo with Claude Code and Codex, alongside the team's business analysis.
 
@@ -100,6 +100,7 @@ Small hand-written programs: a custom arithmetic exam, a projectile simulation a
 
 | | |
 |---|---|
+| 🥇 **1st Place** — Gateway to Tomorrow business case competition 2026 (Café de Coral Track) | Built the interactive pitch app solo and co-developed the strategy |
 | 🥉 **3rd Place** — GAIP Insurance Innovation Competition 2026 (HK Final) | Built the actuarial pricing model and app prototype for an eVTOL air-rescue insurance product |
 | 🏅 **Finalist & Honorable Mention** — Hong Kong Web3 Ideathon 2026 | Led the post-fraud recovery pipeline: insurance pool + auto-payout mechanism |
 | 🎯 **Competitor** — 2026 Bain Cup · HSBC asset-allocation case competition | |
