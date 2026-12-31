@@ -82,7 +82,7 @@ Small hand-written programs: a custom arithmetic exam, a projectile simulation a
 
 ## Work & Startup Experience
 
-**Chief Financial Officer — Alpha Flow** &nbsp;·&nbsp; *Stanford, CA · Jul 2026 – Present*
+**Co-Founder — Alpha Flow** &nbsp;·&nbsp; *Stanford, CA · Jul 2026 – Present*
 - Lead financial planning for an early-stage startup building world-model training infrastructure for AI-driven quantitative trading.
 - Priced the tech stack module by module (solver, operator algebra, controller, visualization) to find where development spend actually goes.
 
@@ -116,7 +116,7 @@ timeline
     2023-24 : RF Thawing Device : Shanghai S&T Prizes
     2025 : HKU Physics + IS&A : RoboMaster Firmware
     2026 : UBCC President : GAIP · 3rd Place : Web3 Ideathon Finalist
-    Summer 2026 : Stanford IHP : CFO · Alpha Flow
+    Summer 2026 : Stanford IHP : Co-Founder · Alpha Flow
 ```
 
 ---
