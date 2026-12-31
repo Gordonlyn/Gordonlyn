@@ -100,10 +100,15 @@ A prototype integrating a 40.68 MHz RF power amplification system, real-time tem
 
 🏆 Second Prize, 2024 "Future Cup" Shanghai S&T Innovation Competition · Third Prize, 39th Shanghai Youth S&T Innovation Competition
 
-### 📊 [Apple Stock Trading Simulator](https://github.com/Gordonlyn/LGYNN)
-*Python · yfinance*
+### 🎾 [ReHit](https://github.com/Gordonlyn/rehit)
+*Team project · Hackbridge × neXus 2027 · World models for tennis*
 
-A text-based trading game that replays one year of real AAPL prices so you can practise buy / sell / hold decisions with a simulated portfolio.
+A training prototype that simulates how a small change in launch angle or speed would move a shot's landing point. I proposed the idea and MVP scope, and built the [racket impact map](https://github.com/Gordonlyn/rehit/tree/feature/racket-impact-map) demo.
+
+### 📊 [GPT Trader](https://github.com/Gordonlyn/LGYNN)
+*Python · yfinance · OpenAI API*
+
+A terminal trading game that replays real AAPL prices day by day. You buy, sell or hold with a simulated portfolio, and GPT offers a suggestion each day.
 
 ---
 
